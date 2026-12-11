@@ -1,10 +1,10 @@
 {
   "schema": "NFL_MATCHUP_MANIFEST_V1",
-  "version": "2930c6ee0b3e02ad4e376563",
-  "packetUrl": "https://github.com/SmasherK25/nfl-matchup-feed/releases/download/feeds-2026-12/packet-2930c6ee0b3e02ad4e376563.json.gz",
-  "sha256": "73b71a06339eb9c09216ae5b6c94d36a312010845b8db53eb6673058d663bfa1",
-  "bytes": 2587247,
-  "lastCheckedAt": "2026-12-10T01:35:57.375Z",
+  "version": "4b3b18894d242f50ff6d639b",
+  "packetUrl": "https://github.com/SmasherK25/nfl-matchup-feed/releases/download/feeds-2026-12/packet-4b3b18894d242f50ff6d639b.json.gz",
+  "sha256": "b380993ad4e6b53aa7e8b9f51011361a2380cb19bac5d133aee853f9c211984b",
+  "bytes": 2587215,
+  "lastCheckedAt": "2026-12-11T04:30:04.116Z",
   "dataThrough": 1796692500000,
   "seasons": [
     2025,
@@ -15,16 +15,6 @@
   "sources": [
     {
       "year": 2018,
-      "key": "players",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2018.csv",
-      "sha256": "8793f1e497a475e13df15a615cad8225c3c87eb0b568b49318c7bd12f6895cb8",
-      "bytes": 7793064,
-      "retrievedAt": "2026-11-29T19:23:43.008Z",
-      "etag": "\"0x8DF4D846CE3F0F4\"",
-      "lastModified": "Sat, 28 Nov 2026 19:18:46 GMT"
-    },
-    {
-      "year": 2018,
       "key": "pbp",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2018.csv.gz",
       "sha256": "11617aecb99b99acfc053ee8eeb96f02d46c33e00e682d9395f0aabe3382d64f",
@@ -32,6 +22,16 @@
       "retrievedAt": "2026-11-29T19:23:43.110Z",
       "etag": "\"0x8DF4D833E26DB60\"",
       "lastModified": "Sat, 28 Nov 2026 19:10:18 GMT"
+    },
+    {
+      "year": 2018,
+      "key": "players",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2018.csv",
+      "sha256": "8793f1e497a475e13df15a615cad8225c3c87eb0b568b49318c7bd12f6895cb8",
+      "bytes": 7793064,
+      "retrievedAt": "2026-11-29T19:23:43.008Z",
+      "etag": "\"0x8DF4D846CE3F0F4\"",
+      "lastModified": "Sat, 28 Nov 2026 19:18:46 GMT"
     },
     {
       "year": 2018,
@@ -67,10 +67,10 @@
       "year": "all",
       "key": "schedule",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-      "sha256": "cc5046cecf61c3a64ecab7294e61855d6cba06ff924534df69a2d35f621e7681",
-      "bytes": 2195078,
-      "retrievedAt": "2026-12-10T01:33:42.647Z",
-      "etag": "W/\"c63e6eea9a5849db0104b68a9f43f33077b7e86945aefd4212d12ff828b680ef\"",
+      "sha256": "4f65ef1b31a8a768be5d37a9378b14e979263f9d8e608f198b8db1e94491e558",
+      "bytes": 2195091,
+      "retrievedAt": "2026-12-11T04:28:51.094Z",
+      "etag": "W/\"b8ee873c999cd7a208d75c1b1adc9128a2ae1b137d8a163057dd451e37e5f58e\"",
       "lastModified": null
     },
     {
@@ -85,16 +85,6 @@
     },
     {
       "year": 2019,
-      "key": "players",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2019.csv",
-      "sha256": "8270011443ba945e6eb3f5cd19e06cb73228f8b089c7318e36b352752578117f",
-      "bytes": 7767524,
-      "retrievedAt": "2026-11-29T19:23:43.423Z",
-      "etag": "\"0x8DF4D8472ABEB2B\"",
-      "lastModified": "Sat, 28 Nov 2026 19:18:56 GMT"
-    },
-    {
-      "year": 2019,
       "key": "teams",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2019.csv",
       "sha256": "3644f4b8d2e0ddc16f01f2bc0ac0d64bdca2b0095d8c2f55d9df2f50d06b1426",
@@ -102,6 +92,16 @@
       "retrievedAt": "2026-11-29T19:23:43.364Z",
       "etag": "\"0x8DF4D84738C0C55\"",
       "lastModified": "Sat, 28 Nov 2026 19:18:57 GMT"
+    },
+    {
+      "year": 2019,
+      "key": "players",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2019.csv",
+      "sha256": "8270011443ba945e6eb3f5cd19e06cb73228f8b089c7318e36b352752578117f",
+      "bytes": 7767524,
+      "retrievedAt": "2026-11-29T19:23:43.423Z",
+      "etag": "\"0x8DF4D8472ABEB2B\"",
+      "lastModified": "Sat, 28 Nov 2026 19:18:56 GMT"
     },
     {
       "year": 2019,
@@ -125,16 +125,6 @@
     },
     {
       "year": 2020,
-      "key": "pbp",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2020.csv.gz",
-      "sha256": "71550eb9d23b0d9e835c329a81018cda3d884145c80ac5969e091be84b806023",
-      "bytes": 18636421,
-      "retrievedAt": "2026-11-29T19:23:43.894Z",
-      "etag": "\"0x8DF4D8365EA0707\"",
-      "lastModified": "Sat, 28 Nov 2026 19:11:25 GMT"
-    },
-    {
-      "year": 2020,
       "key": "players",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2020.csv",
       "sha256": "25e5d262e2d8bbbcbc8fae9a3a5d875b01ad473d4e95802eeb38dca19c043141",
@@ -142,6 +132,16 @@
       "retrievedAt": "2026-11-29T19:23:43.574Z",
       "etag": "\"0x8DF4D847302F809\"",
       "lastModified": "Sat, 28 Nov 2026 19:18:57 GMT"
+    },
+    {
+      "year": 2020,
+      "key": "pbp",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2020.csv.gz",
+      "sha256": "71550eb9d23b0d9e835c329a81018cda3d884145c80ac5969e091be84b806023",
+      "bytes": 18636421,
+      "retrievedAt": "2026-11-29T19:23:43.894Z",
+      "etag": "\"0x8DF4D8365EA0707\"",
+      "lastModified": "Sat, 28 Nov 2026 19:11:25 GMT"
     },
     {
       "year": 2020,
@@ -155,16 +155,6 @@
     },
     {
       "year": 2020,
-      "key": "roster",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2020.csv",
-      "sha256": "dcf25143db7b54ac488d042b6c24142340effced1d6c8599b2084a9f412b3ed2",
-      "bytes": 988000,
-      "retrievedAt": "2026-10-22T17:25:22.725Z",
-      "etag": "\"0x8DBB3F5735191E4\"",
-      "lastModified": "Wed, 13 Sep 2023 01:04:58 GMT"
-    },
-    {
-      "year": 2020,
       "key": "snaps",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2020.csv",
       "sha256": "512e35f17d076eb5d99b933c4a144eb95dcddf40c0320dbb397cae3c35683716",
@@ -174,14 +164,14 @@
       "lastModified": "Thu, 24 Sep 2026 12:50:26 GMT"
     },
     {
-      "year": 2021,
-      "key": "pbp",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.csv.gz",
-      "sha256": "82e8e33c8572d7551a7cb01478c0b728ceb6ee86c5d0ae1a6658611702bf3f67",
-      "bytes": 19537860,
-      "retrievedAt": "2026-11-29T19:23:43.898Z",
-      "etag": "\"0x8DF4D835F1ED96A\"",
-      "lastModified": "Sat, 28 Nov 2026 19:11:14 GMT"
+      "year": 2020,
+      "key": "roster",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2020.csv",
+      "sha256": "dcf25143db7b54ac488d042b6c24142340effced1d6c8599b2084a9f412b3ed2",
+      "bytes": 988000,
+      "retrievedAt": "2026-10-22T17:25:22.725Z",
+      "etag": "\"0x8DBB3F5735191E4\"",
+      "lastModified": "Wed, 13 Sep 2023 01:04:58 GMT"
     },
     {
       "year": 2021,
@@ -192,6 +182,16 @@
       "retrievedAt": "2026-11-29T19:23:43.864Z",
       "etag": "\"0x8DF4D8493435B1F\"",
       "lastModified": "Sat, 28 Nov 2026 19:19:51 GMT"
+    },
+    {
+      "year": 2021,
+      "key": "pbp",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.csv.gz",
+      "sha256": "82e8e33c8572d7551a7cb01478c0b728ceb6ee86c5d0ae1a6658611702bf3f67",
+      "bytes": 19537860,
+      "retrievedAt": "2026-11-29T19:23:43.898Z",
+      "etag": "\"0x8DF4D835F1ED96A\"",
+      "lastModified": "Sat, 28 Nov 2026 19:11:14 GMT"
     },
     {
       "year": 2021,
@@ -245,6 +245,16 @@
     },
     {
       "year": 2022,
+      "key": "snaps",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2022.csv",
+      "sha256": "0018a4833fbf0f825286c1c27450c6254391b548d6c55bcde728e93e4816815a",
+      "bytes": 2379719,
+      "retrievedAt": "2026-10-22T17:25:23.233Z",
+      "etag": "\"0x8DE04A4BE1870EB\"",
+      "lastModified": "Mon, 06 Oct 2025 06:51:14 GMT"
+    },
+    {
+      "year": 2022,
       "key": "teams",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2022.csv",
       "sha256": "388307f15cc7a9b6e2ba87a0822f4096ba8ee2b47ffe39640e87f096815a8750",
@@ -264,14 +274,14 @@
       "lastModified": "Wed, 13 Sep 2023 01:16:12 GMT"
     },
     {
-      "year": 2022,
-      "key": "snaps",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2022.csv",
-      "sha256": "0018a4833fbf0f825286c1c27450c6254391b548d6c55bcde728e93e4816815a",
-      "bytes": 2379719,
-      "retrievedAt": "2026-10-22T17:25:23.233Z",
-      "etag": "\"0x8DE04A4BE1870EB\"",
-      "lastModified": "Mon, 06 Oct 2025 06:51:14 GMT"
+      "year": 2023,
+      "key": "players",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2023.csv",
+      "sha256": "10b5a3be2c6c42baf43246b5ddfd65773b8015af6445dd11c68dde6e3142b0e6",
+      "bytes": 8333349,
+      "retrievedAt": "2026-11-29T19:23:44.315Z",
+      "etag": "\"0x8DF4D84A3145E92\"",
+      "lastModified": "Sat, 28 Nov 2026 19:20:17 GMT"
     },
     {
       "year": 2023,
@@ -292,16 +302,6 @@
       "retrievedAt": "2026-11-29T19:23:44.327Z",
       "etag": "\"0x8DF4D84A42B9080\"",
       "lastModified": "Sat, 28 Nov 2026 19:20:19 GMT"
-    },
-    {
-      "year": 2023,
-      "key": "players",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2023.csv",
-      "sha256": "10b5a3be2c6c42baf43246b5ddfd65773b8015af6445dd11c68dde6e3142b0e6",
-      "bytes": 8333349,
-      "retrievedAt": "2026-11-29T19:23:44.315Z",
-      "etag": "\"0x8DF4D84A3145E92\"",
-      "lastModified": "Sat, 28 Nov 2026 19:20:17 GMT"
     },
     {
       "year": 2023,
@@ -335,16 +335,6 @@
     },
     {
       "year": 2024,
-      "key": "teams",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2024.csv",
-      "sha256": "922b9ebdbb99b61b8ea628a9401abfb3083a0e946db63f40ee0a39bab17e8185",
-      "bytes": 229751,
-      "retrievedAt": "2026-11-29T19:23:44.659Z",
-      "etag": "\"0x8DF4D84A0F03304\"",
-      "lastModified": "Sat, 28 Nov 2026 19:20:14 GMT"
-    },
-    {
-      "year": 2024,
       "key": "players",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2024.csv",
       "sha256": "6c31b380a3bce9adada93cad353d92a0aa7b6e49d7b59d6fe5409f00abfef68f",
@@ -352,6 +342,16 @@
       "retrievedAt": "2026-11-29T19:23:44.685Z",
       "etag": "\"0x8DF4D849FDE6C83\"",
       "lastModified": "Sat, 28 Nov 2026 19:20:12 GMT"
+    },
+    {
+      "year": 2024,
+      "key": "teams",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2024.csv",
+      "sha256": "922b9ebdbb99b61b8ea628a9401abfb3083a0e946db63f40ee0a39bab17e8185",
+      "bytes": 229751,
+      "retrievedAt": "2026-11-29T19:23:44.659Z",
+      "etag": "\"0x8DF4D84A0F03304\"",
+      "lastModified": "Sat, 28 Nov 2026 19:20:14 GMT"
     },
     {
       "year": 2024,
@@ -375,6 +375,16 @@
     },
     {
       "year": 2025,
+      "key": "players",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2025.csv",
+      "sha256": "f7b117394e1435efd368e31ed8a83fe14188c4f96d886b0e8930d986bb75bc1b",
+      "bytes": 8657057,
+      "retrievedAt": "2026-11-29T19:23:44.996Z",
+      "etag": "\"0x8DF4D84C38F742D\"",
+      "lastModified": "Sat, 28 Nov 2026 19:21:12 GMT"
+    },
+    {
+      "year": 2025,
       "key": "pbp",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.csv.gz",
       "sha256": "c5d8ea60b5b9163a6db133a0a7a868fb4a325cda03a22e9e1cf620a6868ac280",
@@ -385,13 +395,13 @@
     },
     {
       "year": 2025,
-      "key": "players",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2025.csv",
-      "sha256": "f7b117394e1435efd368e31ed8a83fe14188c4f96d886b0e8930d986bb75bc1b",
-      "bytes": 8657057,
-      "retrievedAt": "2026-11-29T19:23:44.996Z",
-      "etag": "\"0x8DF4D84C38F742D\"",
-      "lastModified": "Sat, 28 Nov 2026 19:21:12 GMT"
+      "key": "roster",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2025.csv",
+      "sha256": "531ee5de386037bb17de3e3e3d50f7b4ed08789526bbaae9876fdd3dfb4d04ad",
+      "bytes": 1010039,
+      "retrievedAt": "2026-10-22T17:25:23.787Z",
+      "etag": "\"0x8DE819BF05DF263\"",
+      "lastModified": "Sat, 14 Mar 2026 07:33:08 GMT"
     },
     {
       "year": 2025,
@@ -414,34 +424,34 @@
       "lastModified": "Sat, 28 Nov 2026 19:21:13 GMT"
     },
     {
-      "year": 2025,
-      "key": "roster",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2025.csv",
-      "sha256": "531ee5de386037bb17de3e3e3d50f7b4ed08789526bbaae9876fdd3dfb4d04ad",
-      "bytes": 1010039,
-      "retrievedAt": "2026-10-22T17:25:23.787Z",
-      "etag": "\"0x8DE819BF05DF263\"",
-      "lastModified": "Sat, 14 Mar 2026 07:33:08 GMT"
-    },
-    {
       "year": 2026,
       "key": "players",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
-      "sha256": "2e17976b9d746e7b7dd1cebc8ccc2427bccc913ba988bd6d0570672c0d8a68a3",
+      "sha256": "aaa47e0e1bcddfaf173b19cc2e9009c798978c5983d917fe682cc7855a9f441d",
       "bytes": 5960061,
-      "retrievedAt": "2026-12-10T01:33:42.478Z",
-      "etag": "\"0x8DF5650BA04BC77\"",
-      "lastModified": "Thu, 10 Dec 2026 00:01:22 GMT"
+      "retrievedAt": "2026-12-11T04:28:50.957Z",
+      "etag": "\"0x8DF56A4AA74B089\"",
+      "lastModified": "Thu, 10 Dec 2026 10:02:14 GMT"
+    },
+    {
+      "year": 2026,
+      "key": "pbp",
+      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
+      "sha256": "8546c48b27f095657be38597c53c9c75cdf481252b24b990bcfb0e77c91c07c5",
+      "bytes": 13488159,
+      "retrievedAt": "2026-12-11T04:28:51.030Z",
+      "etag": "\"0x8DF56A48949C659\"",
+      "lastModified": "Thu, 10 Dec 2026 10:01:18 GMT"
     },
     {
       "year": 2026,
       "key": "teams",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv",
-      "sha256": "c556b722b411c4c59f2badd1bde222c0e0f9fbbacd4714fa70075988df5435af",
-      "bytes": 156600,
-      "retrievedAt": "2026-12-10T01:33:42.550Z",
-      "etag": "\"0x8DF5650BB41F937\"",
-      "lastModified": "Thu, 10 Dec 2026 00:01:24 GMT"
+      "sha256": "6df38c4ec17fb4949eb6ff97ea5616e10efe223e8e6adfe8c569df3714bed557",
+      "bytes": 156601,
+      "retrievedAt": "2026-12-11T04:28:51.046Z",
+      "etag": "\"0x8DF56A4AB99B0B1\"",
+      "lastModified": "Thu, 10 Dec 2026 10:02:16 GMT"
     },
     {
       "year": 2026,
@@ -457,21 +467,11 @@
       "year": 2026,
       "key": "roster",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv",
-      "sha256": "c1f89ac22ac722acf4e4cc6f7c34fade04f1dcb223ce96d4cc139dfb86c74c39",
+      "sha256": "c6855e7fdbb0e0e4c28cde248c438470a2132eae8930bf5bd138eb57ed201859",
       "bytes": 990938,
-      "retrievedAt": "2026-12-10T01:33:42.626Z",
-      "etag": "\"0x8DF55C2791D1567\"",
-      "lastModified": "Wed, 09 Dec 2026 07:03:05 GMT"
-    },
-    {
-      "year": 2026,
-      "key": "pbp",
-      "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-      "sha256": "f376163d4b119fe247181c08f82da9453046c891f19fd3894e52ac1d47a4e218",
-      "bytes": 13488176,
-      "retrievedAt": "2026-12-10T01:33:42.652Z",
-      "etag": "\"0x8DF56509C94A2BA\"",
-      "lastModified": "Thu, 10 Dec 2026 00:00:33 GMT"
+      "retrievedAt": "2026-12-11T04:28:51.202Z",
+      "etag": "\"0x8DF568B80AE31A0\"",
+      "lastModified": "Thu, 10 Dec 2026 07:02:06 GMT"
     }
   ]
 }
